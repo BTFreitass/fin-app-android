@@ -5,9 +5,9 @@ Aplicativo mobile nativo para Android desenvolvido em **Java** com **Gradle (Kot
 ## Tecnologias
 - **Linguagem:** Java
 - **Plataforma:** Android SDK
-- **Build:** Gradle (uild.gradle.kts)
+- **Build:** Gradle (`build.gradle.kts`)
 
 ## Como executar
 1. Abra o projeto no **Android Studio**.
 2. Aguarde a sincronização do Gradle.
-3. Execute o módulo :app em um emulador ou dispositivo físico.
+3. Execute o módulo `:app` em um emulador ou dispositivo físico.
